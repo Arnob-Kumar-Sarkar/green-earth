@@ -387,7 +387,14 @@
         /* border: 2px solid red; */
     }
     .logo{font-size: larger;}
-    .nav-links{align-items: center; margin-top: 5px;}
+    .nav-links{
+        align-items: center;
+        margin-top: 5px;
+        text-align: center;
+        display: flex;
+        justify-content: space-around;
+        margin-bottom: 5px;
+    }
   }
 
 
