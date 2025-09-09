@@ -211,24 +211,25 @@ async function showPlantDetails(id) {
       desc: raw?.description ?? raw?.shortDescription ?? raw?.short_description ?? ""
     };
 
-    // build modal
-    const modal = document.createElement("div");
-    modal.className = "modal";
-    modal.innerHTML = `
-      <div class="modal-content">
-        <button class="modal-close" aria-label="Close">&times;</button>
-        <h2>${plant.name}</h2>
-        <img src="${plant.image || 'https://via.placeholder.com/600x300?text=No+Image'}" alt="${plant.name}" style="width:100%;max-height:260px;object-fit:cover;border-radius:8px;">
-        <p>${plant.desc}</p>
-      </div>
-    `;
-    document.body.appendChild(modal);
+    // // build modal
+    // const modal = document.createElement("div");
+    // modal.className = "modal";
+    // modal.innerHTML = `
+    //   <div class="modal-content">
+    //     <button class="modal-close" aria-label="Close">&times;</button>
+    //     <h2>${plant.name}</h2>
+    //     <img src="${plant.image || 'https://via.placeholder.com/600x300?text=No+Image'}" alt="${plant.name}" style="width:100%;max-height:260px;object-fit:cover;border-radius:8px;">
+    //     <p>${plant.desc}</p>
+    //   </div>
+    // `;
+    // document.body.appendChild(modal);
 
-    // close handlers
-    modal.querySelector(".modal-close").addEventListener("click", () => modal.remove());
-    modal.addEventListener("click", (e) => { if (e.target === modal) modal.remove(); });
+    // // close handlers
+    // modal.querySelector(".modal-close").addEventListener("click", () => modal.remove());
+    // modal.addEventListener("click", (e) => { if (e.target === modal) modal.remove(); });
 
-  } catch (err) {
+  } 
+  catch (err) {
     console.error("Failed to load detail:", err);
     alert("Failed to load plant details.");
   }
@@ -267,7 +268,7 @@ function updateCart() {
       </div>
       <div class="item-actions">
         <div class="item-sum">${CURRENCY}${(it.price * it.qty).toFixed(2)}</div>
-        <button class="remove-btn" aria-label="Remove">✕</button>
+        <button class="remove-btn" aria-label="Remove">❌</button>
       </div>
     `;
     // attach remove handler
@@ -284,26 +285,6 @@ function updateCart() {
 
 loadCategories();        
 loadPlants(null, null);    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
