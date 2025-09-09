@@ -168,13 +168,10 @@
     cursor: pointer;
     color: red;
   }
-/* ---------------------------
-   Cards: force 3 columns on wide screens,
-   but remain responsive on small screens
-   --------------------------- */
+/* Cards */
    .cards {
     display: grid;
-    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
   }
   
@@ -191,13 +188,13 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    min-height: 340px; /* keeps card from becoming too tall */
+    min-height: 340px;
   }
   
   /* image inside card */
   .card img {
     width: 100%;
-    height: 170px;        /* fixed image height for consistent cards */
+    height: 170px;  
     object-fit: cover;
     border-radius: 8px 8px 0 0;
   }
@@ -205,18 +202,18 @@
   /* category title (left column) */
   .categories .cat-title {
     font-weight: 700;
-    color: #0f5132; /* darker green */
+    color: #0f5132; 
     margin-bottom: 12px;
   }
   
-  /* category-list vertical layout (one per line) */
+  /* category-list vertical layout */
   .category-list {
     display: flex;
     flex-direction: column;
     gap: 10px;
   }
   
-  /* category button look (matches your design) */
+  /* category button look */
   .category-btn {
     text-align: left;
     padding: 8px 12px;
@@ -228,7 +225,7 @@
   }
   .category-btn:hover { background: #ecfdf5; }
   .category-btn.active {
-    background: #15803D;  /* active green (Figma) */
+    background: #15803D; 
     color: #fff;
     font-weight: 600;
   }
@@ -238,14 +235,34 @@
     display: flex;
     flex-direction: column;
     gap: 12px;
+    /* border: 2px solid red; */
   }
   .cart ul {
-    flex: 1;             /* grow the list, pushing the total to the bottom */
+    flex: 1;             
     overflow-y: auto;
     padding-left: 0;
+    /* border: 2px solid red; */
+  }
+  .cart-item{
+    /* border: 2px solid red; */
+    background-color: #edf5ef;
+    border-radius: 8px;
+    padding-left: 4px;
+    padding-right: 4px;
+    border: 2px solid #edf5ef;
+    /* box-shadow: 2px black; */
+  }
+  .tag{
+    border-radius: 8px;
+    background-color: #DCFCE7;
+    color: #15803D;
+    border: 2px solid #DCFCE7;
+    padding-left: 4px;
+    padding-right: 4px;
   }
   .cart p {
-    margin-top: auto;    /* ensures the total sits at bottom */
+    /* border: 2px solid red; */
+    margin-top: none;    
     font-weight: 700;
   }
   
@@ -336,39 +353,7 @@
   } */
   
 
-  /* === MODAL === */
-.modal {
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    background: rgba(0,0,0,0.5);
-    backdrop-filter: blur(5px);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    z-index: 1000;
-  }
-  
-  .hidden { display: none; }
-  
-  .modal-content {
-    background: white;
-    padding: 20px;
-    border-radius: 12px;
-    width: 400px;
-    max-width: 90%;
-    position: relative;
-  }
-  
-  .close {
-    position: absolute;
-    top: 10px; right: 15px;
-    font-size: 24px;
-    cursor: pointer;
-  }
-  
-
-
+ 
 
   /* Footer */
   footer {

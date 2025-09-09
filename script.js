@@ -279,6 +279,7 @@ function updateCart() {
 }
 
 
+
 //    Init page
 
 loadCategories();        
